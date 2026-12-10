@@ -1,0 +1,6 @@
+{
+  "name": "VYBEX",
+  "description": "A visual-first social media platform for sharing photography, short-form reels, ephemeral stories, and real-time conversations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
